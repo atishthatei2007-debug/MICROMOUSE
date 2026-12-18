@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Build & Runtime Artifacts
+*.exe
+*.o
+*.obj
+*.mapdata
+
+# Environment & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --tv-cream: #FAF6F0;
+  --tv-card: #FFFFFF;
+  --tv-peach: #F5E6D3;
+  --tv-orange: #EA6C1A;
+  --tv-orange-bright: #FF8A32;
+  --tv-amber: #F59E0B;
+  --tv-ink: #1E293B;
+  --tv-border: #E2D9CE;
+  --tv-muted: #64748B;
+
+  --tv-steel-dark: #1E293B;
+  --tv-steel-mid: #283548;
+  --tv-steel-light: #334155;
+
+  --font-main: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-digital: 'Orbitron', monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-main);
+    background-color: var(--tv-cream);
+    color: var(--tv-ink);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .font-digital {
+    font-family: var(--font-digital);
+    letter-spacing: 0.03em;
+  }
+}
+
+/* Clean Track Vision Card (Soft Warm Border & Subtle Elevation) */
+.tv-panel {
+  background: var(--tv-card);
+  border: 1px solid var(--tv-border);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(30, 41, 59, 0.05), 0 1px 2px rgba(30, 41, 59, 0.03);
+}
+
+.tv-panel-dark {
+  background: var(--tv-steel-dark);
+  border: 1px solid var(--tv-steel-light);
+  border-radius: 10px;
+  color: #F1F5F9;
+}
+
+.tv-hud {
+  position: relative;
+}
+
+/* Refined Interactive Button */
+.tv-btn {
+  border: 1px solid #D6CCC2;
+  border-radius: 8px;
+  box-shadow: 0 1px 2px rgba(30, 41, 59, 0.05);
+  transition: background-color 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease, transform 0.1s ease;
+}
+
+.tv-btn:hover:not(:disabled) {
+  box-shadow: 0 2px 6px rgba(30, 41, 59, 0.09);
+}
+
+.tv-btn:active:not(:disabled) {
+  transform: translateY(0.5px);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3ECE2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #EA6C1A;
+}
